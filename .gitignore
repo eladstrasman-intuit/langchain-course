@@ -201,3 +201,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# JetBrains IDE — ignore all except shared run configurations
+.idea/*
+!.idea/runConfigurations/
